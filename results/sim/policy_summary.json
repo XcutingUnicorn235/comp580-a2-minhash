@@ -1,0 +1,162 @@
+{
+ "tickets": {
+  "tasks": 70,
+  "duplicates": 28,
+  "hard_negatives": 14,
+  "reused": 20,
+  "wrong": 0,
+  "dup_reused": 20,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.662,
+  "calibration": {
+   "key_conflicts": 45,
+   "max_conflict_sim": 0.562,
+   "threshold": 0.662
+  },
+  "wrong_examples": []
+ },
+ "bugs": {
+  "tasks": 60,
+  "duplicates": 24,
+  "hard_negatives": 12,
+  "reused": 18,
+  "wrong": 0,
+  "dup_reused": 18,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.381,
+  "calibration": {
+   "key_conflicts": 15,
+   "max_conflict_sim": 0.281,
+   "threshold": 0.381
+  },
+  "wrong_examples": []
+ },
+ "docs": {
+  "tasks": 60,
+  "duplicates": 24,
+  "hard_negatives": 11,
+  "reused": 24,
+  "wrong": 0,
+  "dup_reused": 24,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.2,
+  "calibration": {
+   "key_conflicts": 0,
+   "max_conflict_sim": 0.0,
+   "threshold": 0.2
+  },
+  "wrong_examples": []
+ },
+ "citations": {
+  "tasks": 70,
+  "duplicates": 28,
+  "hard_negatives": 14,
+  "reused": 26,
+  "wrong": 0,
+  "dup_reused": 26,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.2,
+  "calibration": {
+   "key_conflicts": 0,
+   "max_conflict_sim": 0.0,
+   "threshold": 0.2
+  },
+  "wrong_examples": []
+ },
+ "hosts": {
+  "tasks": 40,
+  "duplicates": 16,
+  "hard_negatives": 8,
+  "reused": 14,
+  "wrong": 0,
+  "dup_reused": 14,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.2,
+  "calibration": {
+   "key_conflicts": 0,
+   "max_conflict_sim": 0.0,
+   "threshold": 0.2
+  },
+  "wrong_examples": []
+ },
+ "configs": {
+  "tasks": 40,
+  "duplicates": 16,
+  "hard_negatives": 8,
+  "reused": 15,
+  "wrong": 0,
+  "dup_reused": 15,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.2,
+  "calibration": {
+   "key_conflicts": 0,
+   "max_conflict_sim": 0.0,
+   "threshold": 0.2
+  },
+  "wrong_examples": []
+ },
+ "code": {
+  "tasks": 40,
+  "duplicates": 16,
+  "hard_negatives": 8,
+  "reused": 14,
+  "wrong": 0,
+  "dup_reused": 14,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.2,
+  "calibration": {
+   "key_conflicts": 0,
+   "max_conflict_sim": 0.0,
+   "threshold": 0.2
+  },
+  "wrong_examples": []
+ },
+ "threads": {
+  "tasks": 40,
+  "duplicates": 16,
+  "hard_negatives": 8,
+  "reused": 15,
+  "wrong": 0,
+  "dup_reused": 15,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.2,
+  "calibration": {
+   "key_conflicts": 0,
+   "max_conflict_sim": 0.0,
+   "threshold": 0.2
+  },
+  "wrong_examples": []
+ },
+ "revisions": {
+  "tasks": 40,
+  "duplicates": 16,
+  "hard_negatives": 8,
+  "reused": 14,
+  "wrong": 0,
+  "dup_reused": 14,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.2,
+  "calibration": {
+   "key_conflicts": 0,
+   "max_conflict_sim": 0.0,
+   "threshold": 0.2
+  },
+  "wrong_examples": []
+ },
+ "logs": {
+  "tasks": 40,
+  "duplicates": 16,
+  "hard_negatives": 8,
+  "reused": 13,
+  "wrong": 0,
+  "dup_reused": 13,
+  "wrong_on_hard_negative": 0,
+  "threshold": 0.2,
+  "calibration": {
+   "key_conflicts": 0,
+   "max_conflict_sim": 0.0,
+   "threshold": 0.2
+  },
+  "wrong_examples": []
+ }
+}

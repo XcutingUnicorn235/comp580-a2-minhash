@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+work*/
+results_old_docs/
+results/traces/
+results/ablation_recent/traces/
+report/report.html

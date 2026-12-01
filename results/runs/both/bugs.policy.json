@@ -1,0 +1,8 @@
+{
+ "index_build_seconds": 1.108634699950926,
+ "calibration": {
+  "key_conflicts": 15,
+  "max_conflict_sim": 0.281,
+  "threshold": 0.381
+ }
+}

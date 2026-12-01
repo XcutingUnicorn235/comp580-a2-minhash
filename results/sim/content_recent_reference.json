@@ -1,0 +1,74 @@
+{
+ "hosts": {
+  "files": 175,
+  "folded": 135,
+  "identical": 0,
+  "chars_in": 439877,
+  "chars_out": 342109,
+  "lossless": 135,
+  "answer_lines": 446,
+  "answer_lines_recovered": 446,
+  "seconds": 1.1023049008799717,
+  "saving": 0.2223
+ },
+ "configs": {
+  "files": 212,
+  "folded": 164,
+  "identical": 0,
+  "chars_in": 459692,
+  "chars_out": 292549,
+  "lossless": 164,
+  "answer_lines": 424,
+  "answer_lines_recovered": 424,
+  "seconds": 0.985758000286296,
+  "saving": 0.3636
+ },
+ "code": {
+  "files": 283,
+  "folded": 139,
+  "identical": 0,
+  "chars_in": 759713,
+  "chars_out": 346374,
+  "lossless": 139,
+  "answer_lines": 446,
+  "answer_lines_recovered": 446,
+  "seconds": 1.4192880004411563,
+  "saving": 0.5441
+ },
+ "threads": {
+  "files": 710,
+  "folded": 0,
+  "identical": 0,
+  "chars_in": 681171,
+  "chars_out": 681171,
+  "lossless": 0,
+  "answer_lines": 1753,
+  "answer_lines_recovered": 1753,
+  "seconds": 1.6707414006232284,
+  "saving": 0.0
+ },
+ "revisions": {
+  "files": 198,
+  "folded": 151,
+  "identical": 0,
+  "chars_in": 434247,
+  "chars_out": 213889,
+  "lossless": 151,
+  "answer_lines": 990,
+  "answer_lines_recovered": 990,
+  "seconds": 1.1525387000874616,
+  "saving": 0.5074
+ },
+ "logs": {
+  "files": 181,
+  "folded": 0,
+  "identical": 0,
+  "chars_in": 1375218,
+  "chars_out": 1375218,
+  "lossless": 0,
+  "answer_lines": 96,
+  "answer_lines_recovered": 96,
+  "seconds": 0.6014029999496415,
+  "saving": 0.0
+ }
+}
