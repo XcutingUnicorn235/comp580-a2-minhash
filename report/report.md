@@ -1,6 +1,6 @@
 # COMP 480/580 Assignment 2 — MinHash for Efficient Agent Trajectories
 
-**Runhua Liu (rl218)** · code: <GITHUB_URL> · model `gemini-3.5-flash-lite` · harness Spartacus (unmodified)
+**Runhua Liu (rl218)** · code: [github.com/XcutingUnicorn235/comp580-a2-minhash](https://github.com/XcutingUnicorn235/comp580-a2-minhash) · model `gemini-3.5-flash-lite` · harness Spartacus (unmodified)
 
 **Datasets evaluated (8):** `tickets`, `bugs`, `docs` (record-based) and `hosts`, `configs`, `code`, `revisions`, `logs` (corpus-based). `citations` and `threads` were left out of the agent runs; the offline analyses cover all ten.
 
